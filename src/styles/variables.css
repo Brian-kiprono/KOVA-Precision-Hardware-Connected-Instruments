@@ -1,0 +1,16 @@
+:root {
+  --kova-chalk: #F7F7F5;
+  --kova-stone: #EFECE6;
+  --kova-surface: #FFFFFF;
+  --kova-obsidian: #0B0C0E;
+  --kova-slate: #14161A;
+  --kova-ink: #111214;
+  --kova-muted: #5A5E66;
+  --kova-ink-dark: #F4F4F2;
+  --kova-muted-dark: #9CA1AA;
+  --kova-accent: #D45B35;
+  --kova-accent-hover: #BA4925;
+  --kova-border-light: rgba(17, 18, 20, 0.10);
+  --kova-border-dark: rgba(255, 255, 255, 0.11);
+  --kova-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

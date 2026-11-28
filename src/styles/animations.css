@@ -1,0 +1,49 @@
+@keyframes kovaFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes kovaSlideInRight {
+  from {
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes kovaFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-kova-fade-up {
+  animation: kovaFadeUp 0.55s var(--kova-ease) both;
+}
+
+.animate-kova-slide-right {
+  animation: kovaSlideInRight 0.35s var(--kova-ease) both;
+}
+
+.animate-kova-fade-in {
+  animation: kovaFadeIn 0.25s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kova-fade-up,
+  .animate-kova-slide-right,
+  .animate-kova-fade-in {
+    animation: none !important;
+    transition: none !important;
+  }
+}

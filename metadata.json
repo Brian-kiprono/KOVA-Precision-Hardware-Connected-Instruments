@@ -1,0 +1,6 @@
+{
+  "name": "KOVA — Precision Hardware & Connected Instruments",
+  "description": "Official global showcase for KOVA consumer electronics: Kova One flagship smartphone, Kova Studio 15 workstation, Kova Chrono smartwatch, and Kova Acoustic H1 planar headphones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
